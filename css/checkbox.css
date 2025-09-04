@@ -1,0 +1,76 @@
+.check-secondary:checked {
+    background-color: var(--bs-secondary);
+    border-color: var(--bs-secondary);
+}
+
+.check-success:checked {
+    background-color: var(--bs-success);
+    border-color: var(--bs-success);
+}
+
+.check-danger:checked {
+    background-color: var(--bs-danger);
+    border-color: var(--bs-danger);
+}
+
+.check-warning:checked {
+    background-color: var(--bs-warning);
+    border-color: var(--bs-warning);
+}
+
+.check-info:checked {
+    background-color: var(--bs-info);
+    border-color: var(--bs-info);
+}
+
+.check-dark:checked {
+    background-color: var(--bs-dark);
+    border-color: var(--bs-dark);
+}
+
+.check-primary-color:checked {
+    background-color: #e3e1fc;
+    border-color: #e3e1fc;
+    --bs-form-check-bg-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'><path fill='none' stroke='%237267EF' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M6 10l3 3l6-6'/></svg>")!important;
+}
+
+.check-secondary-color:checked {
+    background-color: #e2e3e5;
+    border-color: #e2e3e5;
+    --bs-form-check-bg-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'><path fill='none' stroke='%236c757d' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M6 10l3 3l6-6'/></svg>")!important;
+}
+
+.check-success-color:checked {
+    background-color: #d1f4e0;
+    border-color: #d1f4e0;
+    --bs-form-check-bg-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'><path fill='none' stroke='%2317C666' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M6 10l3 3l6-6'/></svg>")!important;
+}
+
+.check-danger-color:checked {
+    background-color: #fbdbdb;
+    border-color: #fbdbdb;
+    --bs-form-check-bg-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'><path fill='none' stroke='%23EA4D4D' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M6 10l3 3l6-6'/></svg>")!important;
+}
+
+.check-warning-color:checked {
+    background-color: #ffecd2;
+    border-color: #ffecd2;
+    --bs-form-check-bg-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'><path fill='none' stroke='%23ffa21d' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M6 10l3 3l6-6'/></svg>")!important;
+}
+
+.check-info-color:checked {
+    background-color: #d8f4f7;
+    border-color: #d8f4f7;
+    --bs-form-check-bg-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'><path fill='none' stroke='%233ec9d6' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M6 10l3 3l6-6'/></svg>")!important;
+}
+
+.check-dark-color:checked {
+    background-color: #d2d3d5;
+    border-color: #d2d3d5;
+    --bs-form-check-bg-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'><path fill='none' stroke='%231c232f' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M6 10l3 3l6-6'/></svg>")!important;
+}
+
+.form-check-input {
+    width: 1.25em;
+    height: 1.25em;
+}
